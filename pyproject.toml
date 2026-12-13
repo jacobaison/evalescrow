@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evalescrow"
+version = "0.3.0"
+description = "Auditable experiment governance and bounded confirmatory evaluation for AI-assisted research"
+requires-python = ">=3.9"
+dependencies = []
+readme = "README.md"
+license = {file = "LICENSE"}
+keywords = ["ai-agents", "reproducibility", "preregistration", "evaluation"]
+classifiers = ["Development Status :: 3 - Alpha", "Programming Language :: Python :: 3", "Topic :: Scientific/Engineering"]
+
+[project.urls]
+Repository = "https://github.com/jacobaison/evalescrow"
+Issues = "https://github.com/jacobaison/evalescrow/issues"
+
+[tool.setuptools.packages.find]
+include = ["evalescrow*"]

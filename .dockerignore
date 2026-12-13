@@ -1,0 +1,6 @@
+**
+!evalescrow/
+!evalescrow/*.py
+!integrations/
+!integrations/*.py
+!integrations/Dockerfile

@@ -1,0 +1,47 @@
+test_workflow (test_blind_study.BlindStudyTests) ... ok
+test_approval_required (test_core.JournalTests) ... ok
+test_body_tampering (test_core.JournalTests) ... ok
+test_budget_failed_trial (test_core.JournalTests) ... ok
+test_closed_blocks_new_actions (test_core.JournalTests) ... ok
+test_duplicate_attempt (test_core.JournalTests) ... ok
+test_duplicate_trial_ids (test_core.JournalTests) ... ok
+test_external_head_detects_tail_deletion (test_core.JournalTests) ... ok
+test_extra_input (test_core.JournalTests) ... ok
+test_fingerprints_known_vector (test_core.JournalTests) ... ok
+test_finish_before_start (test_core.JournalTests) ... ok
+test_frozen_plan (test_core.JournalTests) ... ok
+test_invalid_budget (test_core.JournalTests) ... ok
+test_lifecycle (test_core.JournalTests) ... ok
+test_modified_input (test_core.JournalTests) ... ok
+test_no_missing_evidence (test_core.JournalTests) ... ok
+test_no_nonfinite_evidence (test_core.JournalTests) ... ok
+test_parallel_budget (test_core.JournalTests) ... ok
+test_pending_trial_blocks_close (test_core.JournalTests) ... ok
+test_unregistered_trial (test_core.JournalTests) ... ok
+test_wrong_approval_hash (test_core.JournalTests) ... ok
+test_budget_persists (test_gateway.GatewayTests) ... ok
+test_changed_budget (test_gateway.GatewayTests) ... ok
+test_changed_candidate (test_gateway.GatewayTests) ... ok
+test_changed_holdout (test_gateway.GatewayTests) ... ok
+test_changed_metric (test_gateway.GatewayTests) ... ok
+test_changed_prediction (test_gateway.GatewayTests) ... ok
+test_changed_protocol (test_gateway.GatewayTests) ... ok
+test_changed_signing_key (test_gateway.GatewayTests) ... ok
+test_deleted_tail (test_gateway.GatewayTests) ... ok
+test_expired (test_gateway.GatewayTests) ... ok
+test_http_boundary (test_gateway.GatewayTests) ... ok
+test_invalid_vector (test_gateway.GatewayTests) ... ok
+test_missing_approval (test_gateway.GatewayTests) ... ok
+test_parallel_budget (test_gateway.GatewayTests) ... ok
+test_replay (test_gateway.GatewayTests) ... ok
+test_rollback_if_insert_fails (test_gateway.GatewayTests) ... ok
+test_tampered_receipt (test_gateway.GatewayTests) ... ok
+test_unregistered_trial (test_gateway.GatewayTests) ... ok
+test_valid_aggregate (test_gateway.GatewayTests) ... ok
+test_wrong_key (test_gateway.GatewayTests) ... ok
+test_separate_process_demo (test_worker.WorkerTests) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 1.294s
+
+OK
