@@ -57,3 +57,14 @@ All five jobs passed again, including all three Python versions, container
 isolation, and the newly named wheel/source build and isolated install.
 
 The owner elected to preserve the private development history separately before the public release. The public repository starts with a clean source snapshot and a GitHub no-reply commit identity rather than publishing personal-email commit metadata.
+
+## Clean release repository validation
+
+Source and workflow commit: acf9ea4e1b94f5018947f06f554cfdd1378fa6f8.
+GitHub Actions: https://github.com/jacobaison/evalescrow/actions/runs/49155548190.
+
+The release snapshot was independently revalidated in the clean repository:
+all five jobs passed, covering Python 3.9, 3.11 and 3.12, the container boundary,
+and source/wheel building and isolated installation. The original development
+history is preserved privately, and the clean repository uses no-reply
+commit identities. No PyPI upload is included in this release.
