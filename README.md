@@ -2,23 +2,62 @@
 
 **Experimental · v0.3.0**
 
+[![Tests](https://github.com/jacobaison/evalescrow/actions/workflows/ci.yml/badge.svg)](https://github.com/jacobaison/evalescrow/actions/workflows/ci.yml) [![MIT license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 **Preregister experiments, limit confirmatory evaluations and preserve auditable evidence in AI-assisted research.**
 
 **Research freely. Validate responsibly.**
 
 An agent can explore hundreds of experimental variations and report only the winner. EvalEscrow gives researchers a common protocol for registering a hypothesis and trial budget, recording approval, checking input identities, and preserving results and failed attempts.
 
-## Quick start
+## Try it in 60 seconds
 
-Python 3.9+, standard-library runtime only. From the repository root (clone or extract the source):
+No API key, account, data download or runtime dependencies are required.
+Use Python 3.9+ and Git:
 
 ```sh
-python3 -m examples.demo
+git clone https://github.com/jacobaison/evalescrow.git
+cd evalescrow
 python3 -m examples.gateway_demo
-python3 -m unittest discover -s tests -v
 ```
 
-The first demo shows the cooperative journal; the second demonstrates the confirmatory evaluation gateway, which refuses replay and excess trials. Install the library into an isolated Python environment with `python -m pip install .` from the source checkout. The demos and integration scripts are source-checkout examples. No PyPI publication is required.
+Expected output:
+
+```text
+Authorized submission: aggregate accuracy 75%
+Duplicate submission: refused
+Second registered, signed candidate: refused (budget exhausted)
+```
+
+The demo uses synthetic data. It exercises the actual confirmatory gateway
+in a separate process, but is not itself an OS-isolation test.
+
+For a cooperative research journal, run `python3 -m examples.demo`.
+Run all tests with `python3 -m unittest discover -s tests -v`.
+To install the library in an isolated Python environment, run
+`python -m pip install .` from the source checkout.
+
+## How it works
+
+```mermaid
+flowchart LR
+  A[Research agent] -->|Candidate predictions| B[Trusted reviewer]
+  B -->|Bound approval| C[Independent evaluator]
+  D[Protected holdout] --> C
+  C -->|One authorized aggregate score| A
+  C --> E[Receipt ledger]
+```
+
+The evaluator checks the exact approved prediction digest, expiry, one-use
+authorization and trial budget. Deploy it in a separate trust domain; the
+library alone is not a sandbox.
+
+## Help shape EvalEscrow
+
+We're looking for early users working on AI agents, ML experiments, or
+reproducibility. Try the demo and share what is missing for your research
+workflow. See [first contribution opportunities](docs/first-contributions.md)
+or [open an issue](https://github.com/jacobaison/evalescrow/issues/new).
 
 ## API
 
