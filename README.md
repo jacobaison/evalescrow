@@ -4,9 +4,7 @@
 
 [![Tests](https://github.com/jacobaison/evalescrow/actions/workflows/ci.yml/badge.svg)](https://github.com/jacobaison/evalescrow/actions/workflows/ci.yml) [![MIT license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-**Preregister experiments, limit confirmatory evaluations and preserve auditable evidence in AI-assisted research.**
-
-**Research freely. Validate responsibly.**
+**Give your research agent one approved shot at a held-out test set and keep a receipt of what it submitted.**
 
 An agent can explore hundreds of experimental variations and report only the winner. EvalEscrow gives researchers a common protocol for registering a hypothesis and trial budget, recording approval, checking input identities, and preserving results and failed attempts.
 
@@ -32,6 +30,9 @@ Second registered, signed candidate: refused (budget exhausted)
 The demo uses synthetic data. It exercises the actual confirmatory gateway
 in a separate process, but is not itself an OS-isolation test.
 
+Try the [Iris walkthrough](docs/iris-holdout.md) to train a small classifier,
+submit a predictions file and inspect a real-data evaluation receipt.
+
 For a cooperative research journal, run `python3 -m examples.demo`.
 Run all tests with `python3 -m unittest discover -s tests -v`.
 To install the library in an isolated Python environment, run
@@ -55,8 +56,8 @@ library alone is not a sandbox.
 ## Help shape EvalEscrow
 
 We're looking for early users working on AI agents, ML experiments, or
-reproducibility. Try the demo and share what is missing for your research
-workflow. See [first contribution opportunities](docs/first-contributions.md)
+reproducibility. Try the Iris walkthrough with your own predictions and tell us where the
+handoff got stuck. See [first contribution opportunities](docs/first-contributions.md)
 or [open an issue](https://github.com/jacobaison/evalescrow/issues/new).
 
 ## API
