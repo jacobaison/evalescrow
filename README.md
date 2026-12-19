@@ -56,9 +56,9 @@ library alone is not a sandbox.
 ## Help shape EvalEscrow
 
 We're looking for early users working on AI agents, ML experiments, or
-reproducibility. Try the Iris walkthrough with your own predictions and tell us where the
-handoff got stuck. See [first contribution opportunities](docs/first-contributions.md)
-or [open an issue](https://github.com/jacobaison/evalescrow/issues/new).
+reproducibility. Try the [Iris walkthrough](docs/iris-holdout.md) with the included example or your own predictions. Did you get a receipt? If anything stopped you, which step? [Share your result in a GitHub issue](https://github.com/jacobaison/evalescrow/issues/new?title=Iris%20walkthrough%20feedback).
+
+See [first contribution opportunities](docs/first-contributions.md).
 
 ## API
 
