@@ -55,6 +55,10 @@ library alone is not a sandbox.
 
 ## Help shape EvalEscrow
 
+![Iris demo output showing a receipt with 20 out of 20 correct predictions and the second submission refused](docs/evalescrow-iris-preview.png)
+
+Where, if anywhere, would you use this in your evaluation workflow?
+
 We're looking for early users working on AI agents, ML experiments, or
 reproducibility. Try the [Iris walkthrough](docs/iris-holdout.md) with the included example or your own predictions. Did you get a receipt? If anything stopped you, which step? [Share your result in a GitHub issue](https://github.com/jacobaison/evalescrow/issues/new?title=Iris%20walkthrough%20feedback).
 
