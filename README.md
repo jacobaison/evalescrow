@@ -53,6 +53,24 @@ The evaluator checks the exact approved prediction digest, expiry, one-use
 authorization and trial budget. Deploy it in a separate trust domain; the
 library alone is not a sandbox.
 
+## Example: validate a support-agent prompt change
+
+A support team reviews 50 traces and finds that its agent sometimes promises a
+refund before checking eligibility. It revises the prompt using those traces.
+Before tuning, the evaluator sets aside 20 other cases and keeps their expected
+refund decisions private.
+
+After choosing a prompt, the team runs it on the 20 held-out cases and exports a
+candidate JSON file. The file has a `description` identifying the prompt and a
+`predictions` array in holdout order, with `1` for approve and `0` for deny.
+A reviewer authorizes that exact predictions file. EvalEscrow compares it with
+the private labels and records an aggregate score in a receipt. For example, 18
+correct decisions yield a score of 0.90. With a one-submission budget, a new
+candidate submitted after seeing that score is refused under the same protocol.
+
+The [Iris walkthrough](docs/iris-holdout.md) runs this same file handoff,
+approval, scoring, and budget check with a small public dataset.
+
 ## Help shape EvalEscrow
 
 ![Iris demo output showing a receipt with 20 out of 20 correct predictions and the second submission refused](docs/evalescrow-iris-preview.png)
